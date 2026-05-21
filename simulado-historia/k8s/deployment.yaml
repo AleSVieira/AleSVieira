@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: simulado-historia:latest
+          image: simulado-historia:guia-estudo
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080

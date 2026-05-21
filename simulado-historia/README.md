@@ -4,8 +4,10 @@ Aplicacao Python para estudar os capitulos do material em `7serie/materia/histor
 
 Recursos:
 
+- guia de estudo no inicio de cada capitulo disponivel;
 - resumo por capitulo;
 - explicacao dos principais conceitos;
+- 20 questoes por capitulo disponivel;
 - questoes dissertativas;
 - questoes de multipla escolha;
 - espaco para respostas;
@@ -13,7 +15,7 @@ Recursos:
 - exibicao de acertos, erros e respostas corretas;
 - consulta das imagens originais do material.
 
-Observacao: o diretorio `Capitulo-03` nao foi encontrado no material anexado. O capitulo 03 aparece como pendente no sistema.
+Observacao: o diretorio `Capitulo-03` nao foi encontrado no material anexado. O capitulo 03 aparece como pendente no sistema, sem questoes geradas.
 
 ## Local
 

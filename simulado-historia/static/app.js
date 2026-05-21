@@ -56,6 +56,28 @@ function renderChapter(chapter) {
     )
     .join("");
 
+  const studyGuide = chapter.study_guide?.length
+    ? `
+      <section class="study-guide">
+        <h3>Guia de estudo para responder o simulado</h3>
+        <div class="guide-grid">
+          ${chapter.study_guide
+            .map(
+              (section) => `
+                <article class="guide-block">
+                  <strong>${section.title}</strong>
+                  <ul>
+                    ${section.items.map((item) => `<li>${item}</li>`).join("")}
+                  </ul>
+                </article>
+              `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
   const images = chapter.images.length
     ? `
       <section class="panel">
@@ -83,6 +105,7 @@ function renderChapter(chapter) {
           <h2>${chapter.title}</h2>
         </div>
       </div>
+      ${studyGuide}
       <h3>Resumo do capitulo</h3>
       <p>${chapter.summary}</p>
       <h3>Principais conceitos</h3>
@@ -101,7 +124,7 @@ function renderQuiz(chapter) {
   quizForm.innerHTML = `
     <section class="panel">
       <h2>Simulado</h2>
-      <p>As questoes dissertativas sao corrigidas por palavras-chave do conteudo. Ao final, a nota e calculada de 0 a 10 e o gabarito aparece junto com acertos e erros.</p>
+      <p>Este capitulo tem ${chapter.questions.length} questoes. As dissertativas sao corrigidas por palavras-chave do conteudo. Ao final, a nota e calculada de 0 a 10 e o gabarito aparece junto com acertos e erros.</p>
     </section>
     ${chapter.questions.map(renderQuestion).join("")}
     <div class="actions">

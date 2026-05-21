@@ -67,12 +67,14 @@ http://localhost:18080
 
 Recursos disponiveis:
 
+- guia de estudo no inicio de cada capitulo disponivel;
 - resumo por capitulo;
 - conceitos principais;
+- 20 questoes por capitulo disponivel;
 - questoes dissertativas e de multipla escolha;
 - campo para respostas;
 - correcao automatica com nota de 0 a 10;
 - exibicao de perguntas certas, erradas e respostas corretas;
 - imagens originais dos capitulos como referencia.
 
-Observacao: o diretorio `Capitulo-03` nao foi encontrado no material de historia, entao o capitulo 03 aparece como pendente no simulado.
+Observacao: o diretorio `Capitulo-03` nao foi encontrado no material de historia, entao o capitulo 03 aparece como pendente no simulado, sem questoes geradas.
