@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simulado de Historia - 7 Serie</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">7 serie - Historia</p>
+        <h1>Simulado por capitulo</h1>
+      </div>
+      <div class="score-card" id="scoreCard">
+        <span>Nota</span>
+        <strong>--</strong>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-title">Capitulos</div>
+        <nav id="chapterNav" class="chapter-nav"></nav>
+      </aside>
+
+      <section class="content">
+        <div id="chapterView"></div>
+        <form id="quizForm" class="quiz"></form>
+        <section id="resultView" class="results hidden"></section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
